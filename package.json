@@ -9,7 +9,11 @@
   "scripts": {
     "test": "node test.js"
   },
-  "keywords": ["fs","json","jsonl"],
+  "keywords": [
+    "fs",
+    "json",
+    "jsonl"
+  ],
   "author": "allnulled",
   "license": "WTFPL"
 }

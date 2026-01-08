@@ -5,8 +5,22 @@ Clase para la gestión de: files, directories, json, jsonl.
 ## Instalación
 
 ```sh
-npm i -s nwt-persister
+git clone https://github.com/allnulled/nwt-persister.git .
 ```
+
+## Inclusión
+
+*NPM/Microsoft/El tonto de los cojones está complicando el login para usuarios Linux, parece. Así que...*
+
+Los ficheros:
+
+- `nwt-file-persister.js`
+- `nwt-directory-persister.js`
+- `nwt-json-persister.js`
+- `nwt-jsonl-persister.js`
+- `nwt-persister.js`
+
+Se pueden incluir tanto con `require` como con `<script>`.
 
 ## Uso
 
