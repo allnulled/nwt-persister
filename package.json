@@ -1,0 +1,15 @@
+{
+  "name": "nwt-persister",
+  "version": "1.0.0",
+  "description": "Clase para la gestión de: files, directories, json, jsonl.",
+  "main": "api.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["fs","json","jsonl"],
+  "author": "allnulled",
+  "license": "WTFPL"
+}
