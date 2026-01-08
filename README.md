@@ -22,6 +22,8 @@ Los ficheros:
 
 Se pueden incluir tanto con `require` como con `<script>`.
 
+Sí, hay un uso desde el browser: como accesor de propiedades.
+
 ## Uso
 
 ```js
@@ -51,4 +53,6 @@ await NwtPersister.jsonl.insert("test/file-2.jsonl", {name:"Kodos"}); // returns
 await NwtPersister.jsonl.select("test/file-2.jsonl", row => row.name === "Carl"); // returns an array of rows
 await NwtPersister.jsonl.update("test/file-2.jsonl", row => row.name === "Carl", { name: "Carlsberg" }); // returns an array of uids
 await NwtPersister.jsonl.delete("test/file-2.jsonl", row => row.name === "Carl"); // returns an array of uids
+// Accesor de propiedades:
+await NwtPersister.json.get({ name: "Carl" }, ["name"]); // returns "Carl"
 ```
